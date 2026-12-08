@@ -1,211 +1,204 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6b3fa0&height=120&section=header"/>
+ <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6b3fa0&height=120&section=header"/>
 
 <div align="center">
 
 # 💜 Luana Martins
 
-### Front-End Developer • React • TypeScript • Next.js
+### Cybersecurity Student • Blue Team • Security Analyst
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=9B6DFF&center=true&vCenter=true&random=false&width=1000&lines=Hello%2C+I'm+Luana+Martins+🌸;Front-End+Developer;React+%7C+TypeScript+%7C+Next.js;Building+interfaces+with+code+%26+creativity)](https://git.io/typing-svg)
-
-<br>
-
-<img src="https://global.discourse-cdn.com/nubank/original/3X/d/4/d4861933dd8725efeb2574861bf7b3151daa1ee5.gif" width="110"/>
-
-</div>
-
----
-
-## 🌸 About Me
-
-👩🏻‍💻 I'm **Luana Martins**, a Front-End Developer focused on creating modern, responsive and intuitive web interfaces.
-
-🎨 I enjoy combining **design, technology and creativity** to transform ideas into functional applications.
-
-🚀 Currently improving my knowledge in **React, TypeScript, Next.js and full-stack development**, while building projects to strengthen my experience with real-world application architecture.
-
-📚 I'm constantly learning and exploring new technologies, with a focus on becoming a more complete developer.
-
----
-
-## 💻 Technologies & Tools
-
-### 🌐 Front-End
-
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50px" title="HTML5"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50px" title="CSS3"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50px" title="JavaScript"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="50px" title="TypeScript"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50px" title="React"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="50px" title="Next.js"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vite/vite-original.svg" width="50px" title="Vite"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="50px" title="Sass"/>
-
-</div>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=9B6DFF&center=true&vCenter=true&random=false&width=1000&lines=Hello%2C+I'm+Luana+Martins+%F0%9F%8C%B8;Cybersecurity+Student;Learning+Blue+Team+%26+SOC;Linux+%7C+Networking+%7C+Security;Always+Learning%2C+Always+Investigating)](https://git.io/typing-svg)
 
 <br>
 
-### 🎨 Styling & UI
-
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="50px" title="Tailwind CSS"/>
-<img src="https://styled-components.com/logo.png" width="50px" title="Styled Components"/>
+<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="130"/>
 
 </div>
 
 ---
 
-## ⚙️ Back-End & APIs
+## 🛡️ About Me
 
-<div align="center">
+👩🏻‍💻 Hi! I'm **Luana Martins**, a technology enthusiast transitioning into the field of **Cybersecurity**.
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="50px" title="C#"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="50px" title=".NET"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50px" title="Node.js"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="50px" title="NestJS"/>
+🔐 Currently studying cybersecurity fundamentals, network security, Linux, system hardening and security operations.
 
-</div>
+📚 I'm pursuing the **Google Cybersecurity Professional Certificate** and developing practical skills through **TryHackMe** labs.
 
-### 🔌 Back-End Knowledge
+💻 My previous experience and knowledge in programming, APIs, databases and web development help me understand applications and identify potential security risks.
 
-- C#
-- ASP.NET Core
-- .NET
-- Web APIs
-- REST APIs
-- JSON
-- HTTP
-- CRUD
-- Authentication
-- Authorization
-- Cookies
-- API integration
-- Entity Framework Core
-- Relational databases
-- SQLite
-- Basic API architecture
+🎯 My current goal is to develop my skills in **Blue Team, SOC Analysis, Threat Detection and Incident Response**.
+
+🌱 I believe in continuous learning, hands-on practice and responsible security research.
 
 ---
 
-## ⚛️ React & Next.js
+## 🔐 Cybersecurity Skills & Technologies
 
-### React
-
-- React with TypeScript
-- Functional Components
-- Props
-- State
-- Hooks
-- `useState`
-- `useEffect`
-- `useMemo`
-- React Router
-- Protected Routes
-- Forms
-- API integration
-- Component organization
-
-### Next.js
-
-- Next.js
-- App Router
-- Pages and layouts
-- Routing
-- Server and Client Components
-- Dynamic routes
-- Metadata
-- API integration
-- Tailwind CSS
-- Application structure
-- Responsive interfaces
-
----
-
-## 🧠 Programming Knowledge
+### 🐧 Operating Systems & Environment
 
 <div align="center">
 
-| 💡 Concept | 📚 Knowledge |
-|---|---|
-| Programming Logic | ⭐⭐⭐⭐ |
-| JavaScript | ⭐⭐⭐⭐ |
-| TypeScript | ⭐⭐⭐⭐ |
-| React | ⭐⭐⭐⭐ |
-| Next.js | ⭐⭐⭐ |
-| HTML & CSS | ⭐⭐⭐⭐⭐ |
-| REST APIs | ⭐⭐⭐⭐ |
-| C# | ⭐⭐⭐ |
-| ASP.NET Core | ⭐⭐⭐ |
-| Git & GitHub | ⭐⭐⭐⭐ |
-| Responsive Design | ⭐⭐⭐⭐ |
-
-</div>
-
----
-
-## 🛠️ Tools & Development
-
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50px" title="Git"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="50px" title="GitHub"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="50px" title="VS Code"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="50px" title="NPM"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="50px" title="Linux"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="50px" title="Bash"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50px" title="Docker"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="50px" title="Vercel"/>
 
 </div>
 
+- Linux fundamentals
+- Terminal and command-line operations
+- File permissions and user management
+- System hardening
+- Basic Bash commands
+- Docker fundamentals
+
+### 🌐 Networking & Security
+
+- TCP/IP
+- OSI Model
+- DNS
+- HTTP / HTTPS
+- IP and MAC addresses
+- Network ports and protocols
+- Firewalls
+- Network segmentation
+- Network security fundamentals
+
+### 🔎 Security & Analysis
+
+- CIA Triad
+- Threats and vulnerabilities
+- Risk management
+- Security hardening
+- Least Privilege
+- Multi-Factor Authentication (MFA)
+- Security Information and Event Management (SIEM) fundamentals
+- Incident Response
+- Security logs and monitoring
+- OWASP fundamentals
+
+### 🧰 Security Tools
+
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="50px" title="Linux"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50px" title="Docker"/>
+<img src="https://www.kali.org/images/kali-dragon-icon.svg" width="50px" title="Nmap"/>
+<img src="https://www.wireshark.org/assets/icons/wireshark-fin.png" width="50px" title="Wireshark"/>
+
+</div>
+
+- Nmap
+- Wireshark
+- OWASP ZAP
+- TryHackMe
+- Git & GitHub
+- PostgreSQL
+
 ---
 
-## 🚀 Featured Projects
+## 💻 Programming & Development Background
 
-### 💜 RarityRoom
+My development background gives me an additional perspective on application security and software architecture.
 
-> Geek collectible marketplace built with React, TypeScript and ASP.NET Core.
+**Languages & Technologies**
 
-**Technologies:**
+`HTML` `CSS` `JavaScript` `TypeScript` `React` `Next.js` `C#` `.NET` `Node.js` `SQL`
 
-`React` `TypeScript` `Vite` `CSS` `C#` `.NET` `ASP.NET Core` `REST API` `Git`
+**Knowledge**
 
-**Features:**
-
-- 🔐 Authentication
-- 👤 User registration and login
-- 🛍️ Product registration
-- ✏️ Product editing
-- 🗑️ Product deletion
-- 🔎 Product search
-- ❤️ Favorites
-- 🛒 Shopping cart
-- 📦 Orders
-- 🔌 Front-End + Back-End integration
-- 🚀 Front-End deployed with Vercel
-- ☁️ Back-End deployed with Railway
+- REST APIs
+- HTTP requests and responses
+- Authentication and Authorization
+- CRUD operations
+- Relational databases
+- PostgreSQL
+- SQLite
+- Docker
+- Git and GitHub
 
 ---
 
-### 💼 DevJobs
+## 🚩 Hands-on Labs & Projects
 
-> Job board project focused on practicing modern Front-End architecture.
+### 🔍 Security Investigation — Web Application Analysis
 
-**Technologies:**
+> Technical investigation of suspicious website behavior and potential security indicators.
 
-`Next.js` `React` `TypeScript` `Tailwind CSS`
+**Topics investigated:**
 
-**Concepts practiced:**
+- HTTP response headers
+- DNS records
+- Desktop and mobile content differences
+- JavaScript redirects
+- Website behavior analysis
+- Security headers
+- Technical evidence documentation
 
-- App Router
-- Components
-- Layouts
-- Routing
-- Responsive Design
-- Reusable UI
-- Tailwind CSS
-- TypeScript
+`Linux` `Bash` `HTTP` `DNS` `JavaScript` `Web Security`
+
+### 🐧 Linux Security Lab
+
+> Practical Linux administration and security exercises.
+
+**Topics:**
+
+- User and permission management
+- File system permissions
+- System hardening
+- Terminal commands
+- Security configurations
+
+`Linux` `Bash` `Hardening`
+
+### 🌐 Network Security Lab
+
+> Learning network protocols, traffic analysis and network reconnaissance in authorized lab environments.
+
+**Topics:**
+
+- TCP/IP
+- Network ports
+- Nmap scanning
+- Network discovery
+- Protocol analysis
+
+`Nmap` `Networking` `Linux`
+
+### 🛡️ TryHackMe Labs
+
+> Hands-on cybersecurity learning through guided rooms and practical challenges.
+
+**Topics:**
+
+- Cybersecurity fundamentals
+- Network security
+- Linux
+- Web security
+- Vulnerability analysis
+- Security concepts
+
+`TryHackMe` `Blue Team` `Cybersecurity`
+
+---
+
+## 🎓 Education & Certifications
+
+- **Google Cybersecurity Professional Certificate** — Coursera (In Progress)
+- **TryHackMe** — Hands-on Cybersecurity Learning (In Progress)
+
+---
+
+## 📚 Currently Learning
+
+<div align="center">
+
+`Linux Security` → `Networking` → `System Hardening`
+
+`SIEM` → `Log Analysis` → `Incident Response`
+
+`Threat Detection` → `Vulnerability Management` → `Blue Team`
+
+</div>
 
 ---
 
@@ -225,31 +218,26 @@
 
 <div align="center">
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=moon-11&theme=tokyo-night)](https://github.com/moon-11)
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=moon-11&theme=tokyo-night)](https://github.com/moon-11)
 
 </div>
 
+---
 
-
-## 🌱 Currently Learning
+## 🌸 Let's Connect
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-9B6DFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/luana-martins-01488a280/)
 
-React
-   ↓
-TypeScript
-   ↓
-Next.js
-   ↓
-Tailwind CSS
-   ↓
-REST APIs
-   ↓
-C# / ASP.NET Core
-   ↓
-Entity Framework Core
-   ↓
-Databases
-   ↓
-Full-Stack Development
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-6b3fa0?style=for-the-badge&logo=github&logoColor=white)](https://github.com/moon-11)
+
+</div>
+
+<div align="center">
+
+### 💜 Learning. Practicing. Securing.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6b3fa0&height=100&section=footer"/>
+
+</div>
